@@ -1,3 +1,5 @@
+> **Note:** This is an experimental test project for personal learning. Many features described below are prototypes or not implemented yet. Not production-ready.
+
 <div align="center">
   <h1>🛡️ XDP-Spectre <br> <small>Singularity Edition</small></h1>
   <p><b>Evading State-Level Censorship with Kernel-Level Precision.</b></p>
